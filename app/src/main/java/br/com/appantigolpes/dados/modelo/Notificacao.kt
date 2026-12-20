@@ -4,5 +4,5 @@ import java.time.LocalDateTime
 
 data class Notificacao(val remetente: String,
                        val texto: String,
-                       val appOrigem: String,
+                       val appOrigem: AppOrigem,
                        val  dataHora: LocalDateTime)
