@@ -1,6 +1,6 @@
-package br.com.appantigolpes.dados.modelo;
+package br.com.appantigolpes.dados.modelo
 
-public enum AppOrigem {
+enum class AppOrigem {
     SMS,
     Whatsapp
 }
